@@ -49,4 +49,4 @@ I also actively participate in data and digital analytics communities to exchang
 Based in Malmö, Sweden. Open to full-time opportunities and freelance projects in data analytics, digital analytics, MarTech, business intelligence and data governance across the Öresund region and remotely.
 
 [LinkedIn](https://www.linkedin.com/in/iryna-gotovusha-a52583a2/) · [Personal website](https://gotovusha.com)
-<p align="center"><img src="mascot-banner-labels.png" width="35%" alt="Crystal mascot with my analytics steps: Consent, GTM, Events, Integrations, Reports, Funnel, Audience"></p>
+<p align="left"><img src="mascot-banner-labels.png" width="45%" alt="Crystal mascot with my analytics steps: Consent, GTM, Events, Integrations, Reports, Funnel, Audience"></p>
