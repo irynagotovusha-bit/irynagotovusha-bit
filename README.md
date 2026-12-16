@@ -39,4 +39,6 @@ I'm open to freelance projects and to a full-time role in Malmö, Lund or Copenh
 
 I work in Swedish, English and Ukrainian.
 
-<p align="center"><img src="mascot-banner-labels.png" width="100%" alt="Crystal mascot with my analytics steps: Consent, GTM, Events, Integrations, Reports, Funnel, Audience"></p>
+<p align="center">
+  <img src="mascot-banner-labels.png" width="35%" alt="Crystal mascot with my analytics steps: Consent, GTM, Events, Integrations, Reports, Funnel, Audience">
+</p>
